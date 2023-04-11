@@ -1,1 +1,2 @@
-Welcome to the WikiParcialAuto wiki!
+# Equipo
+## Gabriel Beltrán, Susana Pérez y Jessica Albarracín
