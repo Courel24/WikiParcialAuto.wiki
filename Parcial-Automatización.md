@@ -32,3 +32,9 @@ Ahora bien en esta parte inicial y como factor determinante se hace uso de luces
 
 Finalmente se hace énfasis que en la visualización de Codesys se tiene en cuenta tiempos ideales de colocar una mandarina en un entorno ideal.
 
+![HMI](https://user-images.githubusercontent.com/68252500/231368684-3db25119-721a-4d7d-806e-60057526186e.JPG)
+
+
+#Montaje
+
+Para el montaje 
