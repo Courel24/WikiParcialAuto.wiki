@@ -102,3 +102,11 @@ En la figura 4 se denotan las luces que hacen referencia al buen funcionamiento 
 ***
 En la Figura 5 se evidencia el montaje de la maqueta con las bandas de mandarinas y de cajas, además de la implementación de pulsadores como botones de inicio y detenerse y las mandarinas que se representan con los pimpones
 
+***
+
+![f33](https://user-images.githubusercontent.com/68252500/231430290-d1edcaf7-beaa-41e8-b2e2-b9e4aa65e417.JPG)
+
+> Figura 6. Implementación sensor infrarrojo
+
+***
+En la figura 6 se evidencia el funcionamiento del sensor infrarrojo al pasar el pimpon que representa la naranja para el pertinente conteo
