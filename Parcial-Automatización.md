@@ -36,10 +36,12 @@ Finalmente se hace énfasis que en la visualización de Codesys se tiene en cuen
 
 ![HMI](https://user-images.githubusercontent.com/68252500/231368907-18ffc496-bac0-456f-af04-5a8dc34212bb.JPG)
 
+
+> Figura 1. HMI Codesys
+
 ***
-Figura 1. HMI Codesys
 
 
-#Montaje
+# Montaje
 
-Para el montaje 
+Para el montaje se debe tener encuenta que en el primer requisito se especifica el uso de PLC, por lo que el Arduino va a actuar como PLC y el código de Codesys va a ser llevado a OpenPLC 
