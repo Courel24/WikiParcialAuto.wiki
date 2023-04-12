@@ -59,5 +59,4 @@ Además de eso se hace uso de las luces piloto
 * Luz verde que indica el buen funcionamiento del sistema
 * Luz roja indica que el sistema se ha detenido
 
-
-openPLC tiene en cuenta en motor paso a paso por lo que son 4 salidas que no es usual se suele pensar en una y el de codesys es codigo basado en tiempo el de openPLC se basa en sensores y actuadores
+Por ende y teniendo en cuenta los implementos base nombrados anteriormente se tiene en cuenta al crear el archivo de openPLC, que para el motor paso a paso hay 4 salidas para el movimiento de una banda, esto es importante ya que se suele pensar es en una única salida no en 4 distintas además el código de Codesys esta basado en eventos en el tiempo, en openPLC se debe basar en los sensores y actuadores que se utilizaron.
