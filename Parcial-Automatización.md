@@ -58,6 +58,8 @@ En la figura 2 se muestra el HMI implementado en codesys en el que se ve el proc
 
 Para el montaje se debe tener encuenta que en el primer requisito se especifica el uso de PLC, por lo que el Arduino va a actuar como PLC y el código de Codesys se tradujo para OpenPLC para su correcto funcionamiento. Las mayores diferencias radican en que para montar en físico se debe tener en cuenta los sensores y actuadores que se van a implementar.
 
+El montaje originalmente se realizó haciendo uso de motores paso a paso, se realizó una prueba previa haciendo uso de código en C para comprobar la veracidad de los componentes y el funcionamiento del conjunto siendo exitoso con un movimiento totalmente controlado de las bandas de mandarinas y cajas, sin embargo, debido a las limitaciones de openPLC (salidas digitales disponibles) ya que el openPLC no puede acceder a todos los recursos del arduino fue necesario realizar un cambio a motorreductores asi como cambiar el codigo a Ladder posterior a estos cambios la maqueta no fue funcional.
+
 
 ## Implementos
 
@@ -71,11 +73,16 @@ Además de eso se hace uso de las luces piloto
 * Luz verde que indica el buen funcionamiento del sistema
 * Luz roja indica que el sistema se ha detenido
 
-Por ende y teniendo en cuenta los implementos base nombrados anteriormente se tiene en cuenta al crear el archivo de openPLC. El montaje originalmente se quería hacer con motores paso a paso sin embargo no fue posible implementarlos por el mapeo de las variables físicas ya que solo se permiten 4 salidas distintas y se requerían al menos 6 para implementarlas, ya que el openPLC no puede acceder a todos los recursos del arduino.
+Por ende y teniendo en cuenta los implementos base nombrados anteriormente se tiene en cuenta al crear el archivo de openPLC. 
+
+
+
 
 Adicionalmente para el montaje físico se hace uso de madera, balso, silicona, estaño, cautín, tubo PVC, cinta elástica, jumpers, cartón, entre otros.
 
 A continuación se evidencia el proceso de montaje físico del proyecto
+
+
 
 ***
 
@@ -109,3 +116,11 @@ En la Figura 5 se evidencia el montaje de la maqueta con las bandas de mandarina
 
 ***
 En la figura 6 se evidencia el funcionamiento del sensor infrarrojo al pasar el pimpon que representa la naranja para el pertinente conteo
+
+***
+
+![maqueta](https://user-images.githubusercontent.com/68252500/231447564-804a5ac8-ed9b-4d7e-a089-9cdfbb4daa51.JPG)
+> Figura 7. Maqueta
+
+***
+En la figura 7 se ve el modelo final de la maqueta con la adición de los motorreductores y la unión de todos los elementos faltantes para así hacer la diferenciación entre la banda de mandarinas y la banda de cajas permitiendo así demostrar el proceso automatizado.
