@@ -48,15 +48,16 @@ Para el montaje se debe tener encuenta que en el primer requisito se especifica 
 
 ## Implementos
 
-Se hace uso de sensor infrarrojo para la detección de las mandarinas que llegan al final de la banda, cuya función principal radica en el conteo de mandarinas para la precisión requerida
+Se hace uso de sensor infrarrojo FC-03 para la detección de las mandarinas que llegan al final de la banda, cuya función principal radica en el conteo de mandarinas para la precisión requerida, para el conteo de las mandarinas y como luz indicadora se puede ver en el sensor cuando se enciende la luz verde propia del sensor 
 
 Se hace uso de motores como actuadores para el movimiento de las bandas. 
 * Motorreductor que cuenta con un mecanismo para girar más despacio haciendolo ideal para la banda transportadora de mandarinas
 actuadores entradas boton start reset y pilotos led
-* Motor paso a paso, es más preciso por lo que se puede programar para que de las vueltas exactas que requiera el usuario por lo que es ideal para el movimiento de las cajas y es utilizado en la banda transportadora de cajas.
+* Motor paso a paso con controlador ULN2003, es más preciso por lo que se puede programar para que de las vueltas exactas que requiera el usuario por lo que es ideal para el movimiento de las cajas y es utilizado en la banda transportadora de cajas.
 
 Además de eso se hace uso de las luces piloto
 * Luz verde que indica el buen funcionamiento del sistema
+* Luz roja indica que el sistema se ha detenido
 
 
 openPLC tiene en cuenta en motor paso a paso por lo que son 4 salidas que no es usual se suele pensar en una y el de codesys es codigo basado en tiempo el de openPLC se basa en sensores y actuadores
