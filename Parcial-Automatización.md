@@ -11,7 +11,7 @@ Fruver 1A S.A. tiene la necesidad de automatizar el proceso de las bandas de man
 4. HMI que proporcione en tiempo real los estados del proceso
 5. Prototipo funcional físico
 
-# Ideación
+# Ideación y planteamiento en Codesys
 
 Se propone un MPV en el que se evidencie el movimiento de las bandas de mandarinas y de cajas para el proceso automatizado. Para la creación del prototipo se propone el uso de Codesys como herramienta de simulación y programación del lenguaje Ladder. Se hace la implementación a partir de los distintos segmentos como se ve evidenciado a continuación en el que se explica puntualmente cada uno de ellos en el siguente pdf.
 
