@@ -2,7 +2,7 @@
 ## Gabriel Beltrán, Susana Pérez y Jessica Albarracín
 
 # Problemática
-Necesidad de automatizar el proceso de las mandarinas de Fruver 1A S.A. Para que seleccione de a 50 y se vayan llenando las cajas para una meta de 100 cajas diarias.
+Fruver 1A S.A. tiene la necesidad de automatizar el proceso de las bandas de mandarinas para mejorar su producción, requiere que el llenado de cajas con un número de hasta 50 mandarinas y una producción diaria de 100 cajas, para lograr esta meta es necesario implementar un proceso de control y automatización.
 
 # Requerimientos
 1. Automatizar el proceso con el uso de PLC, sensores y actuadores
@@ -13,7 +13,7 @@ Necesidad de automatizar el proceso de las mandarinas de Fruver 1A S.A. Para que
 
 # Ideación
 
-Se propone un MPV en el que se evidencie el movimiento de las bandas de mandarinas y de cajas para el proceso automatizado. Para la creación del prototipo se propone el uso de Codesys como herramienta de simulación y programación del lenguaje Ladder. Se hace la implementación a partir de los distintos segmentos como se ve evidenciado a continuación en el que se explica puntualmente cada uno de ellos en el pdf adjunto
+Se propone un MPV en el que se evidencie el movimiento de las bandas de mandarinas y de cajas para el proceso automatizado. Para la creación del prototipo se propone el uso de Codesys como herramienta de simulación y programación del lenguaje Ladder. Se hace la implementación a partir de los distintos segmentos como se ve evidenciado a continuación en el que se explica puntualmente cada uno de ellos en el siguente pdf.
 
 [Documentación Codesys Proyecto](https://drive.google.com/file/d/1vTY50BmqokVdMcysf94y17lFWu_Eu6__/view?usp=sharing)
 
@@ -26,7 +26,7 @@ Para ello, se hacen uso de Timers y Contadores. Cuyas funciones se describen a c
 
 Ahora bien en esta parte inicial y como factor determinante se hace uso de luces piloto para la representación del buen funcionamiento y los pulsadores correspondientes a un inicio y un alto en el sistema. El buen funcionamiento se refleja con luz verde, el alto con luz roja y el paso de las mandarinas por el sensor infrarrojo se ve con un piloto naranja que titila cada vez que pasa una mandarina por el sistema (Con el uso de un timer en Codesys).
 
-2. En segunda instancia y como parte adicional en el código se hace referencia a toda la parte visual y de animación en el que el usuario ve por medio del HMI el proceso de movimiento de las mandarinas en las cajas, así mismo se hace uso de timers y contadores que permiten la correcta visualización de los elementos del proceso. Respecto a la visualización en el siguiente video se ve claramente el funcionamiento.
+2. En segunda instancia y como parte adicional en el código se hace referencia a toda la parte visual y de animación en el que el usuario ve por medio del HMI el proceso de movimiento de las mandarinas en las cajas, así mismo se hace uso de timers y contadores que permiten la correcta visualización de los elementos del proceso, por medio de timers adicionales que actuan como flancos para activar el contador y se mueva correctamente la animación. Respecto a la visualización en el siguiente video se ve claramente el funcionamiento.
 
 [Video Funcionamiento HMI](https://vimeo.com/manage/videos/816791641/privacy)
 
