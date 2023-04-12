@@ -52,7 +52,7 @@ Finalmente se hace énfasis que en la visualización de Codesys se tiene en cuen
 > Figura 2. HMI Codesys
 
 ***
-
+En la figura 2 se muestra el HMI implementado en codesys en el que se ve el proceso de manera clara y el funcionamiento tal como se ve en el video referenciado anteriormente
 
 # Montaje
 
