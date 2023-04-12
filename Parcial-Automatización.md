@@ -28,3 +28,4 @@ Ahora bien en esta parte inicial y como factor determinante se hace uso de luces
 
 2. En segunda instancia y como parte adicional en el código se hace referencia a toda la parte visual y de animación en el que el usuario ve por medio del HMI el proceso de movimiento de las mandarinas en las cajas, así mismo se hace uso de timers y contadores que permiten la correcta visualización de los elementos del proceso. Respecto a la visualización en el siguiente video se ve claramente el funcionamiento
 
+[Video Funcionamiento HMI](https://vimeo.com/manage/videos/816791641/privacy)
