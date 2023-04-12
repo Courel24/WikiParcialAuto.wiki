@@ -58,7 +58,6 @@ En la figura 2 se muestra el HMI implementado en codesys en el que se ve el proc
 
 Para el montaje se debe tener encuenta que en el primer requisito se especifica el uso de PLC, por lo que el Arduino va a actuar como PLC y el código de Codesys se tradujo para OpenPLC para su correcto funcionamiento. Las mayores diferencias radican en que para montar en físico se debe tener en cuenta los sensores y actuadores que se van a implementar.
 
-MOSTRAR CODIGO EN OPENPLC
 
 ## Implementos
 
