@@ -54,8 +54,8 @@ Finalmente se hace énfasis que en la visualización de Codesys se tiene en cuen
 ***
 En la figura 2 se muestra el HMI implementado en codesys en el que se ve el proceso de manera clara y el funcionamiento tal como se ve en el video referenciado anteriormente
 # Circuito
+![5v](https://user-images.githubusercontent.com/68252500/231514170-a91b632c-7680-4883-92b8-75944590b7ba.JPG)
 
-![circ](https://user-images.githubusercontent.com/68252500/231512736-b8115067-b066-4ed9-b36c-9c017334136f.jpeg)
 > Figura 3. Circuito
 
 ***
