@@ -17,14 +17,6 @@ Se propone un MPV en el que se evidencie el movimiento de las bandas de mandarin
 
 [Documentación Codesys Proyecto](https://drive.google.com/file/d/1vTY50BmqokVdMcysf94y17lFWu_Eu6__/view?usp=sharing)
 
-***
-
-![diagAct](https://user-images.githubusercontent.com/68252500/231398639-43e04071-d262-4ee8-992f-f403cc6826a4.png)
-
-> Figura 1. Diagrama de Actividades
-
-***
-
 En el anterior documento se evidencia la implementación en Ladder en Codesys, que consta de dos partes principales.
 1. La parte inicial del código hace referencia al proceso que se quiere automatizar, es decir, el conteo de las naranjas para proceder a las cajas y finalmente terminar con un determinado número
 
@@ -37,6 +29,16 @@ Cuyas funciones se describen a continuación:
 Ahora bien en esta parte inicial y como factor determinante se hace uso de luces piloto para la representación del buen funcionamiento y los pulsadores correspondientes a un inicio y un alto en el sistema. El buen funcionamiento se refleja con luz verde, el alto con luz roja y el paso de las mandarinas por el sensor infrarrojo se ve con un piloto naranja que titila cada vez que pasa una mandarina por el sistema (Con el uso de un timer en Codesys).
 
 2. En segunda instancia y como parte adicional en el código se hace referencia a toda la parte visual y de animación en el que el usuario ve por medio del HMI el proceso de movimiento de las mandarinas en las cajas, así mismo se hace uso de timers y contadores que permiten la correcta visualización de los elementos del proceso, por medio de timers adicionales que actuan como flancos para activar el contador y se mueva correctamente la animación. Respecto a la visualización en el siguiente video se ve claramente el funcionamiento.
+
+***
+
+![diagAct](https://user-images.githubusercontent.com/68252500/231398639-43e04071-d262-4ee8-992f-f403cc6826a4.png)
+
+> Figura 1. Diagrama de Actividades
+
+***
+
+En la figura 1, se evidencia el diagrama de actividades del proceso automatizado en el que se enuncian claramente los pasos que sigue el proceso para culminar el fin de turno exitosamente.
 
 [Video Funcionamiento HMI](https://vimeo.com/manage/videos/816791641/privacy)
 
