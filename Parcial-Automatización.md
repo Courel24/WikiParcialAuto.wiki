@@ -46,10 +46,17 @@ Finalmente se hace énfasis que en la visualización de Codesys se tiene en cuen
 
 Para el montaje se debe tener encuenta que en el primer requisito se especifica el uso de PLC, por lo que el Arduino va a actuar como PLC y el código de Codesys se tradujo para OpenPLC para su correcto funcionamiento. Las mayores diferencias radican en que para montar en físico se debe tener en cuenta los sensores y actuadores que se van a implementar.
 
-## Sensor
+## Implementos
 
 Se hace uso de sensor infrarrojo para la detección de las mandarinas que llegan al final de la banda, cuya función principal radica en el conteo de mandarinas para la precisión requerida
 
+Se hace uso de motores como actuadores para el movimiento de las bandas. 
+* Motorreductor que cuenta con un mecanismo para girar más despacio haciendolo ideal para la banda transportadora de mandarinas
 actuadores entradas boton start reset y pilotos led
+* Motor paso a paso, es más preciso por lo que se puede programar para que de las vueltas exactas que requiera el usuario por lo que es ideal para el movimiento de las cajas y es utilizado en la banda transportadora de cajas.
+
+Además de eso se hace uso de las luces piloto
+* Luz verde que indica el buen funcionamiento del sistema
+
 
 openPLC tiene en cuenta en motor paso a paso por lo que son 4 salidas que no es usual se suele pensar en una y el de codesys es codigo basado en tiempo el de openPLC se basa en sensores y actuadores
