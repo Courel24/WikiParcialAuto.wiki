@@ -17,6 +17,14 @@ Se propone un MPV en el que se evidencie el movimiento de las bandas de mandarin
 
 [Documentación Codesys Proyecto](https://drive.google.com/file/d/1vTY50BmqokVdMcysf94y17lFWu_Eu6__/view?usp=sharing)
 
+***
+
+![diagAct](https://user-images.githubusercontent.com/68252500/231398639-43e04071-d262-4ee8-992f-f403cc6826a4.png)
+
+> Figura 1. Diagrama de Actividades
+
+***
+
 En el anterior documento se evidencia la implementación en Ladder en Codesys, que consta de dos partes principales.
 1. La parte inicial del código hace referencia al proceso que se quiere automatizar, es decir, el conteo de las naranjas para proceder a las cajas y finalmente terminar con un determinado número
 
@@ -39,7 +47,7 @@ Finalmente se hace énfasis que en la visualización de Codesys se tiene en cuen
 ![HMI](https://user-images.githubusercontent.com/68252500/231368907-18ffc496-bac0-456f-af04-5a8dc34212bb.JPG)
 
 
-> Figura 1. HMI Codesys
+> Figura 2. HMI Codesys
 
 ***
 
