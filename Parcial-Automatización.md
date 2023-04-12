@@ -58,7 +58,7 @@ En la figura 2 se muestra el HMI implementado en codesys en el que se ve el proc
 
 Para el montaje se debe tener encuenta que en el primer requisito se especifica el uso de PLC, por lo que el Arduino va a actuar como PLC y el código de Codesys se tradujo para OpenPLC para su correcto funcionamiento. Las mayores diferencias radican en que para montar en físico se debe tener en cuenta los sensores y actuadores que se van a implementar.
 
-El montaje originalmente se realizó haciendo uso de motores paso a paso, se realizó una prueba previa haciendo uso de código en C para comprobar la veracidad de los componentes y el funcionamiento del conjunto siendo exitoso con un movimiento totalmente controlado de las bandas de mandarinas y cajas, sin embargo, debido a las limitaciones de openPLC (salidas digitales disponibles) ya que el openPLC no puede acceder a todos los recursos del arduino fue necesario realizar un cambio a motorreductores asi como cambiar el codigo a Ladder posterior a estos cambios la maqueta no fue funcional.
+El montaje originalmente se realizó haciendo uso de motores paso a paso y su control ULN2003, se realizó una prueba previa haciendo uso de código en C para comprobar la veracidad de los componentes y el funcionamiento del conjunto siendo exitoso con un movimiento totalmente controlado de las bandas de mandarinas y cajas, sin embargo, debido a las limitaciones de openPLC (salidas digitales disponibles) ya que el openPLC no puede acceder a todos los recursos del arduino fue necesario realizar un cambio a motorreductores asi como cambiar el codigo a Ladder posterior a estos cambios la maqueta no fue funcional.
 
 
 ## Implementos
