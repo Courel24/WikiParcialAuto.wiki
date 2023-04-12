@@ -1,4 +1,4 @@
-# Equipo Digital arriba
+# Equipo
 ## Gabriel Beltrán, Susana Pérez y Jessica Albarracín
 
 # Problemática
