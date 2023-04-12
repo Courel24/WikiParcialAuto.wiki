@@ -26,6 +26,9 @@ Para ello, se hacen uso de Timers y Contadores. Cuyas funciones se describen a c
 
 Ahora bien en esta parte inicial y como factor determinante se hace uso de luces piloto para la representación del buen funcionamiento y los pulsadores correspondientes a un inicio y un alto en el sistema. El buen funcionamiento se refleja con luz verde, el alto con luz roja y el paso de las mandarinas por el sensor infrarrojo se ve con un piloto naranja que titila cada vez que pasa una mandarina por el sistema (Con el uso de un timer en Codesys).
 
-2. En segunda instancia y como parte adicional en el código se hace referencia a toda la parte visual y de animación en el que el usuario ve por medio del HMI el proceso de movimiento de las mandarinas en las cajas, así mismo se hace uso de timers y contadores que permiten la correcta visualización de los elementos del proceso. Respecto a la visualización en el siguiente video se ve claramente el funcionamiento
+2. En segunda instancia y como parte adicional en el código se hace referencia a toda la parte visual y de animación en el que el usuario ve por medio del HMI el proceso de movimiento de las mandarinas en las cajas, así mismo se hace uso de timers y contadores que permiten la correcta visualización de los elementos del proceso. Respecto a la visualización en el siguiente video se ve claramente el funcionamiento.
 
 [Video Funcionamiento HMI](https://vimeo.com/manage/videos/816791641/privacy)
+
+Finalmente se hace énfasis que en la visualización de Codesys se tiene en cuenta tiempos ideales de colocar una mandarina en un entorno ideal.
+
