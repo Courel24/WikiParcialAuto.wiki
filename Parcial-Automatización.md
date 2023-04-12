@@ -22,5 +22,7 @@ En el anterior documento se evidencia la implementación en Ladder en Codesys, q
 
 Para ello, se hacen uso de Timers y Contadores. Cuyas funciones se describen a continuación:
 * Timers: El uso de los timers se relaciona directamente con el tiempo en que se demora una mandarina en recorrer la banda, el tiempo de lectura del sensor infrarrojo y así mismo simula la luz piloto y el tiempo en que aparece una nueva mandarina. Por el lado de las cajas también controlan el tiempo de movimiento de la segunda banda.
-* Contadores:
+* Contadores: El uso de los contadores se hace principalmente para el conteo de las mandarinas para llegar al número deseado, en este caso 5 mandarinas ya que se ve reflejado en decenas pero se ajusta a las necesidades del usuario. Adicionalmente a las cajas incluso con contador total de cajas para la finalización del turno.
+
+Ahora bien en esta parte inicial y como factor determinante se hace uso de luces piloto para la representación del buen funcionamiento y los pulsadores correspondientes a un inicio y un alto en el sistema. El buen funcionamiento se refleja con luz verde, el alto con luz roja y el paso de las mandarinas por el sensor infrarrojo se con un p
 
