@@ -125,6 +125,9 @@ En la figura 6 se evidencia el funcionamiento del sensor infrarrojo al pasar el 
 ***
 En la figura 7 se ve el modelo final de la maqueta con la adición de los motorreductores y la unión de todos los elementos faltantes para así hacer la diferenciación entre la banda de mandarinas y la banda de cajas permitiendo así demostrar el proceso automatizado.
 
+# Conclusión
+Finalmente se concluye que la solución planteada para la resolución del problema es adecuada y cumple con los requisitos planteados, sin embargo, debido a la necesidad de usar openPLC y Arduino no se llega a la solución más óptima. Cómo se vio en el Codesys y la animación planteada en el HMI la lógica cumple con estos aspectos y de ser implementada Fruver 1A S.A. tendría un sistema automatizado de mandarinas
+
 # Referencias
 [1] 1.5 installing openplc runtime on microcontrollers Página inicial. Available at: https://openplcproject.com/docs/installing-openplc-runtime-on-arduino-and-other-platforms/ (Accessed: April 10, 2023). 
 
