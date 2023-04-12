@@ -62,3 +62,6 @@ Además de eso se hace uso de las luces piloto
 * Luz roja indica que el sistema se ha detenido
 
 Por ende y teniendo en cuenta los implementos base nombrados anteriormente se tiene en cuenta al crear el archivo de openPLC, que para el motor paso a paso hay 4 salidas para el movimiento de una banda, esto es importante ya que se suele pensar es en una única salida no en 4 distintas además el código de Codesys esta basado en eventos en el tiempo, en openPLC se debe basar en los sensores y actuadores que se utilizaron.
+
+Adicionalmente para el montaje físico se hace uso de madera, balso, silicona, estaño, cautín, tubo PVC, cinta elástica, jumpers, cartón, entre otros.
+
