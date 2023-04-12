@@ -17,3 +17,10 @@ Se propone un MPV en el que se evidencie el movimiento de las bandas de mandarin
 
 [Documentación Codesys Proyecto](https://drive.google.com/file/d/1vTY50BmqokVdMcysf94y17lFWu_Eu6__/view?usp=sharing)
 
+En el anterior documento se evidencia la implementación en Ladder en Codesys, que consta de dos partes principales.
+1. La parte inicial del código hace referencia al proceso que se quiere automatizar, es decir, el conteo de las naranjas para proceder a las cajas y finalmente terminar con un determinado número
+
+Para ello, se hacen uso de Timers y Contadores. Cuyas funciones se describen a continuación:
+* Timers: El uso de los timers se relaciona directamente con el tiempo en que se demora una mandarina en recorrer la banda, el tiempo de lectura del sensor infrarrojo y así mismo simula la luz piloto y el tiempo en que aparece una nueva mandarina. Por el lado de las cajas también controlan el tiempo de movimiento de la segunda banda.
+* Contadores:
+
