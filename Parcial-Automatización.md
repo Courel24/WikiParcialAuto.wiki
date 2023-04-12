@@ -58,6 +58,8 @@ Finalmente se hace énfasis que en la visualización de Codesys se tiene en cuen
 
 Para el montaje se debe tener encuenta que en el primer requisito se especifica el uso de PLC, por lo que el Arduino va a actuar como PLC y el código de Codesys se tradujo para OpenPLC para su correcto funcionamiento. Las mayores diferencias radican en que para montar en físico se debe tener en cuenta los sensores y actuadores que se van a implementar.
 
+MOSTRAR CODIGO EN OPENPLC
+
 ## Implementos
 
 Se hace uso de sensor infrarrojo FC-03 para la detección de las mandarinas que llegan al final de la banda, cuya función principal radica en el conteo de mandarinas para la precisión requerida, para el conteo de las mandarinas y como luz indicadora se puede ver en el sensor cuando se enciende la luz verde propia del sensor 
@@ -74,4 +76,17 @@ Además de eso se hace uso de las luces piloto
 Por ende y teniendo en cuenta los implementos base nombrados anteriormente se tiene en cuenta al crear el archivo de openPLC, que para el motor paso a paso hay 4 salidas para el movimiento de una banda, esto es importante ya que se suele pensar es en una única salida no en 4 distintas además el código de Codesys esta basado en eventos en el tiempo, en openPLC se debe basar en los sensores y actuadores que se utilizaron.
 
 Adicionalmente para el montaje físico se hace uso de madera, balso, silicona, estaño, cautín, tubo PVC, cinta elástica, jumpers, cartón, entre otros.
+
+A continuación se evidencia el proceso de montaje físico del proyecto
+
+***
+
+![banda](https://user-images.githubusercontent.com/68252500/231401929-872f938c-8dd1-4379-b091-58dc3ada73c3.JPG)
+> Figura 3. Banda de movimiento
+
+***
+En la figura 3 se ve la implementación para las bandas de movimiento de las mandarinas y las cajas, cuentan con un mecanismo para rodar el cual se logró  con el uso de PVC, cartón, palos de balso y madera como base para sostenerse además de la banda elástica central
+
+
+
 
