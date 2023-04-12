@@ -67,13 +67,12 @@ Se hace uso de sensor infrarrojo FC-03 para la detección de las mandarinas que 
 Se hace uso de motores como actuadores para el movimiento de las bandas. 
 * Motorreductor que cuenta con un mecanismo para girar más despacio haciendolo ideal para la banda transportadora de mandarinas
 actuadores entradas boton start reset y pilotos led
-* Motor paso a paso con controlador ULN2003, es más preciso por lo que se puede programar para que de las vueltas exactas que requiera el usuario por lo que es ideal para el movimiento de las cajas y es utilizado en la banda transportadora de cajas.
 
 Además de eso se hace uso de las luces piloto
 * Luz verde que indica el buen funcionamiento del sistema
 * Luz roja indica que el sistema se ha detenido
 
-Por ende y teniendo en cuenta los implementos base nombrados anteriormente se tiene en cuenta al crear el archivo de openPLC, que para el motor paso a paso hay 4 salidas para el movimiento de una banda, esto es importante ya que se suele pensar es en una única salida no en 4 distintas además el código de Codesys esta basado en eventos en el tiempo, en openPLC se debe basar en los sensores y actuadores que se utilizaron.
+Por ende y teniendo en cuenta los implementos base nombrados anteriormente se tiene en cuenta al crear el archivo de openPLC. El montaje originalmente se quería hacer con motores paso a paso sin embargo no fue posible implementarlos por el mapeo de las variables físicas ya que solo se permiten 4 salidas distintas y se requerían al menos 6 para implementarlas, ya que el openPLC no puede acceder a todos los recursos del arduino.
 
 Adicionalmente para el montaje físico se hace uso de madera, balso, silicona, estaño, cautín, tubo PVC, cinta elástica, jumpers, cartón, entre otros.
 
