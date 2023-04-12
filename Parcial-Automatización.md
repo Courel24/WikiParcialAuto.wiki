@@ -95,5 +95,11 @@ En la figura 3 se ve la implementación para las bandas de movimiento de las man
 ***
 En la figura 4 se denotan las luces que hacen referencia al buen funcionamiento del sistema con la luz verde y la luz roja para indicar que el sistema se detiene
 
+***
 
+![montaje1](https://user-images.githubusercontent.com/68252500/231405129-d280c3ac-a66f-4c62-a598-14f6240de34a.JPG)
+> Figura 5. Modelo Maqueta
+
+***
+En la Figura 5 se evidencia el montaje de la maqueta con las bandas de mandarinas y de cajas, además de la implementación de pulsadores como botones de inicio y detenerse y las mandarinas que se representan con los pimpones
 
