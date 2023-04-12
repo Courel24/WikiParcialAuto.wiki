@@ -53,6 +53,12 @@ Finalmente se hace énfasis que en la visualización de Codesys se tiene en cuen
 
 ***
 En la figura 2 se muestra el HMI implementado en codesys en el que se ve el proceso de manera clara y el funcionamiento tal como se ve en el video referenciado anteriormente
+# Circuito
+
+![circ](https://user-images.githubusercontent.com/68252500/231512736-b8115067-b066-4ed9-b36c-9c017334136f.jpeg)
+> Figura 3. Circuito
+
+***
 
 # Montaje
 
@@ -87,43 +93,43 @@ A continuación se evidencia el proceso de montaje físico del proyecto
 ***
 
 ![banda](https://user-images.githubusercontent.com/68252500/231401929-872f938c-8dd1-4379-b091-58dc3ada73c3.JPG)
-> Figura 3. Banda de movimiento
+> Figura 4. Banda de movimiento
 
 ***
-En la figura 3 se ve la implementación para las bandas de movimiento de las mandarinas y las cajas, cuentan con un mecanismo para rodar el cual se logró  con el uso de PVC, cartón, palos de balso y madera como base para sostenerse además de la banda elástica central
+En la figura 4 se ve la implementación para las bandas de movimiento de las mandarinas y las cajas, cuentan con un mecanismo para rodar el cual se logró  con el uso de PVC, cartón, palos de balso y madera como base para sostenerse además de la banda elástica central
 
 ***
 
 ![luz](https://user-images.githubusercontent.com/68252500/231403252-696c6b2d-1706-4b70-a2a5-e43ba90800b5.JPG)
-> Figura 4. Luces
+> Figura 5. Luces
 
 ***
-En la figura 4 se denotan las luces que hacen referencia al buen funcionamiento del sistema con la luz verde y la luz roja para indicar que el sistema se detiene
+En la figura 5 se denotan las luces que hacen referencia al buen funcionamiento del sistema con la luz verde y la luz roja para indicar que el sistema se detiene
 
 ***
 
 ![montaje1](https://user-images.githubusercontent.com/68252500/231405129-d280c3ac-a66f-4c62-a598-14f6240de34a.JPG)
-> Figura 5. Modelo Maqueta
+> Figura 6. Modelo Maqueta
 
 ***
-En la Figura 5 se evidencia el montaje de la maqueta con las bandas de mandarinas y de cajas, además de la implementación de pulsadores como botones de inicio y detenerse y las mandarinas que se representan con los pimpones
+En la Figura 6 se evidencia el montaje de la maqueta con las bandas de mandarinas y de cajas, además de la implementación de pulsadores como botones de inicio y detenerse y las mandarinas que se representan con los pimpones
 
 ***
 
 ![f33](https://user-images.githubusercontent.com/68252500/231430290-d1edcaf7-beaa-41e8-b2e2-b9e4aa65e417.JPG)
 
-> Figura 6. Implementación sensor infrarrojo
+> Figura 7. Implementación sensor infrarrojo
 
 ***
-En la figura 6 se evidencia el funcionamiento del sensor infrarrojo al pasar el pimpon que representa la naranja para el pertinente conteo
+En la figura 7 se evidencia el funcionamiento del sensor infrarrojo al pasar el pimpon que representa la naranja para el pertinente conteo
 
 ***
 
 ![maqueta](https://user-images.githubusercontent.com/68252500/231447564-804a5ac8-ed9b-4d7e-a089-9cdfbb4daa51.JPG)
-> Figura 7. Maqueta
+> Figura 8. Maqueta
 
 ***
-En la figura 7 se ve el modelo final de la maqueta con la adición de los motorreductores y la unión de todos los elementos faltantes para así hacer la diferenciación entre la banda de mandarinas y la banda de cajas permitiendo así demostrar el proceso automatizado.
+En la figura 8 se ve el modelo final de la maqueta con la adición de los motorreductores y la unión de todos los elementos faltantes para así hacer la diferenciación entre la banda de mandarinas y la banda de cajas permitiendo así demostrar el proceso automatizado.
 
 # Conclusión
 Finalmente se concluye que la solución planteada para la resolución del problema es adecuada y cumple con los requisitos planteados, sin embargo, debido a la necesidad de usar openPLC y Arduino no se llega a la solución más óptima. Cómo se vio en el Codesys y la animación planteada en el HMI la lógica cumple con estos aspectos y de ser implementada Fruver 1A S.A. tendría un sistema automatizado de mandarinas
