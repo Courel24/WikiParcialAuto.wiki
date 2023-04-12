@@ -127,4 +127,5 @@ En la figura 7 se ve el modelo final de la maqueta con la adición de los motorr
 
 # Referencias
 [1] 1.5 installing openplc runtime on microcontrollers Página inicial. Available at: https://openplcproject.com/docs/installing-openplc-runtime-on-arduino-and-other-platforms/ (Accessed: April 10, 2023). 
+
 [2] CODESYS online help. [Online]. Available: https://help.codesys.com/webapp/_visu_f_core_visualization;product=core_visualization;version=3.5.17.0. (Accessed: April 10, 2023). 
