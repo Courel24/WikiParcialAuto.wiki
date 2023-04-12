@@ -87,6 +87,13 @@ A continuación se evidencia el proceso de montaje físico del proyecto
 ***
 En la figura 3 se ve la implementación para las bandas de movimiento de las mandarinas y las cajas, cuentan con un mecanismo para rodar el cual se logró  con el uso de PVC, cartón, palos de balso y madera como base para sostenerse además de la banda elástica central
 
+***
+
+![luz](https://user-images.githubusercontent.com/68252500/231403252-696c6b2d-1706-4b70-a2a5-e43ba90800b5.JPG)
+> Figura 4. Luces
+
+***
+En la figura 4 se denotan las luces que hacen referencia al buen funcionamiento del sistema con la luz verde y la luz roja para indicar que el sistema se detiene
 
 
 
